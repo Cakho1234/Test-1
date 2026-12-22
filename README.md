@@ -1,11 +1,6 @@
-# Xin chào, mình là [Họ tên]
-Sinh viên năm nhất ngành [ngành], Trường ĐH Giao thông Vận tải.
-
-## Mục tiêu nghề nghiệp
-Trở thành Web Designer, thiết kế website đẹp, dễ dùng trên cả máy tính và điện thoại.
+# Xin chào, mình là Bùi Lâm Thế Hùng
+Sinh viên năm nhất ngành Khoa Học Máy Tính, Trường ĐH Giao thông Vận tải.
 
 ## Kỹ năng đang học
 - HTML, CSS, JavaScript cơ bản
-- Figma, Photoshop
-- Git và GitHub
-- Tiếng Anh chuyên ngành
+- Tiếng Anh
