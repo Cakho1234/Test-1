@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Giới thiệu bản thân - Họ và tên</title>
+<style>
+:root{color-scheme:light dark;--bg:#f3f7f8;--fg:#132a36;--line:#b8ccd4;--accent:#00647a;--on:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1f28;--fg:#e3eef2;--line:#365260;--accent:#62c4d8;--on:#082029}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:1.05rem/1.65 "Segoe UI",Arial,sans-serif}
+header,main,footer{max-width:760px;margin:auto;padding:24px 20px}
+header{display:flex;gap:24px;align-items:center;border-bottom:6px solid var(--accent)}
+header img{width:140px;height:140px;object-fit:cover;border-radius:50%;flex:none}
+h1{margin:0;font-size:2.2rem;line-height:1.2}
+h2{color:var(--accent);margin-top:36px}
+a{color:var(--accent)}
+.table{overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left}
+label{display:block;margin-top:12px}
+input,textarea,button{width:100%;font:inherit;padding:10px;border:1px solid var(--line);border-radius:6px}
+button{margin-top:16px;background:var(--accent);color:var(--on);cursor:pointer}
+@media(max-width:520px){header{flex-direction:column;text-align:center}h1{font-size:1.8rem}}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+figure{margin:0;text-align:center}
+figure img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;display:block}
+</style>
+</head>
+<body>
+<header>
+  <img src="avatar.jpg" alt="Ảnh chân dung của tôi">
+  <div>
+    <h1>Họ và tên</h1>
+    <p>Sinh viên Công nghệ thông tin, Trường Đại học Giao thông Vận tải</p>
+  </div>
+</header>
+<main>
+  <h2>Về tôi</h2>
+  <p>Xin chào! Tôi đang học ngành Công nghệ thông tin. Tôi muốn tìm hiểu về lập trình web và mạng máy tính.</p>
+
+  <h2>Hình ảnh</h2>
+  <div class="gallery">
+    <figure><img src="hinh1.jpg" alt="Hoạt động học tập của tôi"><figcaption>Học tập</figcaption></figure>
+    <figure><img src="hinh2.jpg" alt="Sở thích của tôi"><figcaption>Sở thích</figcaption></figure>
+    <figure><img src="hinh3.jpg" alt="Khuôn viên trường"><figcaption>Trường của tôi</figcaption></figure>
+  </div>
+
+  <h2>Sở thích và mục tiêu</h2>
+  <ul>
+    <li>Học HTML, CSS và JavaScript</li>
+    <li>Thực hành mạng trên Cisco Packet Tracer</li>
+    <li>Nâng cao tiếng Anh chuyên ngành</li>
+  </ul>
+
+  <h2>Kỹ năng</h2>
+  <div class="table">
+    <table>
+      <tr><th>Kỹ năng</th><th>Mức độ</th></tr>
+      <tr><td>HTML, CSS</td><td>Cơ bản</td></tr>
+      <tr><td>Mạng máy tính</td><td>Đang học</td></tr>
+      <tr><td>Tin học văn phòng</td><td>Khá</td></tr>
+    </table>
+  </div>
+
+  <h2>Liên kết</h2>
+  <p><a href="https://fit.utc.edu.vn" target="_blank" rel="noopener">Khoa Công nghệ thông tin</a></p>
+
+  <h2>Liên hệ</h2>
+  <form action="mailto:email-cua-ban@example.com" method="post" enctype="text/plain">
+    <label for="ten">Họ tên</label>
+    <input id="ten" name="HoTen" required>
+    <label for="email">Email</label>
+    <input id="email" name="Email" type="email" required>
+    <label for="nd">Lời nhắn</label>
+    <textarea id="nd" name="LoiNhan" rows="4" required></textarea>
+    <button type="submit">Gửi lời nhắn</button>
+  </form>
+</main>
+<footer>© 2026 Họ và tên</footer>
+</body>
+</html>
